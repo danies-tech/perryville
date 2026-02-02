@@ -1,0 +1,28 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1218"/>
+      <stop offset="1" stop-color="#1E3445"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="900" x2="1600" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F36B21" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#F36B21" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#beam)"/>
+  <g stroke="#72879C" stroke-opacity="0.35" stroke-width="2">
+    <path d="M120 140H1480"/>
+    <path d="M120 190H1480"/>
+    <path d="M120 240H1480"/>
+  </g>
+  <g stroke="#F36B21" stroke-opacity="0.7" stroke-width="3">
+    <path d="M200 700C420 560 620 560 860 690C1100 820 1320 820 1480 700"/>
+  </g>
+  <g fill="#203244" stroke="#4B6278" stroke-width="2">
+    <rect x="180" y="420" width="220" height="260" rx="12"/>
+    <rect x="450" y="360" width="240" height="320" rx="12"/>
+    <rect x="740" y="330" width="260" height="350" rx="12"/>
+    <rect x="1050" y="390" width="260" height="290" rx="12"/>
+  </g>
+</svg>
