@@ -1,0 +1,28 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B141C"/>
+      <stop offset="1" stop-color="#22384A"/>
+    </linearGradient>
+    <radialGradient id="pulse" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1050 250) rotate(120) scale(520 400)">
+      <stop stop-color="#F36B21" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#F36B21" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#pulse)"/>
+  <g stroke="#6F8498" stroke-opacity="0.45" stroke-width="2">
+    <circle cx="320" cy="280" r="180"/>
+    <circle cx="320" cy="280" r="260"/>
+  </g>
+  <g stroke="#F36B21" stroke-opacity="0.7" stroke-width="3">
+    <path d="M520 520H1220"/>
+    <path d="M520 580H1220"/>
+  </g>
+  <g fill="#1B2A38" stroke="#4C6275" stroke-width="2">
+    <rect x="520" y="300" width="180" height="280" rx="12"/>
+    <rect x="740" y="260" width="200" height="320" rx="12"/>
+    <rect x="980" y="340" width="220" height="240" rx="12"/>
+    <rect x="1240" y="380" width="140" height="200" rx="12"/>
+  </g>
+</svg>
